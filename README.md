@@ -350,11 +350,11 @@ Example response:
 
 ---
 
-## 👥 Team Technologic
+## 👥 Team VisionX06
 
 | Member             | Responsibility                                    |
 | ------------------ | ------------------------------------------------- |
-| **Akshada Kapadi** | Team Lead • Backend Development • API Integration |
+| **Akshada**        | Team Lead • Backend Development • API Integration |
 | **Atharva**        | AI/ML Model Development                           |
 | **Divya**          | Frontend & Dashboard                              |
 | **Riya**           | GIS & Mapping                                     |
